@@ -13,8 +13,5 @@ Solutions engineer in logistics technology, based in Budapest. At work I bring a
 - **[Vikunja](https://github.com/go-vikunja/vikunja)** (self-hosted task manager): merged fixes for the desktop app (zoom shortcuts, tray menu) and a faster assignee picker.
 - **[Jotty](https://github.com/fccview/jotty)** (self-hosted notes app): merged fix for sign-in protected app manifest requests.
 
-## Private work
-
-Most of my projects are private: a GPU server that runs local language models, a local voice typing app, and data tools that score results with a local LLM. I build them with AI-assisted development (Claude Code) and I am happy to show them in an interview.
 
 [LinkedIn](https://www.linkedin.com/in/david-takacs-tolnai/)

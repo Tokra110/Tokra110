@@ -4,7 +4,7 @@ Solutions engineer in logistics technology, based in Budapest. At work I bring a
 
 ## Public projects
 
-- **[Medical record redactor](https://github.com/Tokra110/orvosi-dokumentum-anonimizalo)**: desktop app that removes personal data from Hungarian medical PDFs before they go to an AI model. A local NER model plus rule-based checks, fully offline, with Linux and Windows installers. Python, PySide6, Docling, ONNX Runtime.
+- **[Medical record redactor](https://github.com/Tokra110/hungarian-medical-redactor)**: desktop app that removes personal data from Hungarian medical PDFs before they go to an AI model. A local NER model plus rule-based checks, fully offline, with Linux and Windows installers. Python, PySide6, Docling, ONNX Runtime.
 - **[Open source currency converter](https://github.com/Tokra110/open-source-currency-converter)**: Chrome extension that finds prices on web pages and converts them with daily European Central Bank rates. No tracking, no API key. Available in the [Chrome Web Store](https://chromewebstore.google.com/detail/open-source-currency-conv/ajmdjncpdkofkpfciaiedeknhpembagf).
 - **[Big Brother continued](https://github.com/Tokra110/big-brother-continued)**: Factorio 2.1 update of a radar and surveillance mod. Lua.
 
